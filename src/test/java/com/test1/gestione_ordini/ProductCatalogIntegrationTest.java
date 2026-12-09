@@ -2,13 +2,11 @@ package com.test1.gestione_ordini;
 
 import com.test1.gestione_ordini.dto.request.ProductRequest;
 import com.test1.gestione_ordini.entity.ProductDocument;
-import com.test1.gestione_ordini.repository.ProductMongoRepository;
+import com.test1.gestione_ordini.repository.ProductDocumentMongoRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.resttestclient.TestRestTemplate;
-import org.springframework.boot.resttestclient.autoconfigure.AutoConfigureTestRestTemplate;
-import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.ResponseEntity;
 import org.springframework.test.context.ActiveProfiles;
 
@@ -26,7 +24,7 @@ public class ProductCatalogIntegrationTest extends AbstractIntegrationTest{
     private TestRestTemplate restTemplate;
 
     @Autowired
-    private ProductMongoRepository mongoRepository;
+    private ProductDocumentMongoRepository mongoRepository;
 
     @BeforeEach
     void setUp() {

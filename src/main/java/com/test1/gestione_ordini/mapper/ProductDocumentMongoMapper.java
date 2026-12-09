@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 import java.time.Instant;
 
 @Component
-public class ProductMongoMapper {
+public class ProductDocumentMongoMapper {
 
     public ProductDocument toDocument(ProductRequest request) {
 
